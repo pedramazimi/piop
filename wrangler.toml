@@ -1,0 +1,8 @@
+name = "piop"
+main = "src/worker.ts"
+compatibility_date = "2024-05-29"
+compatibility_flags = ["nodejs_compat"]
+
+kv_namespaces = [
+  { binding = "settings", id = "8a2c6ec294084b46a6bfd3e3c9479b00" }
+]
